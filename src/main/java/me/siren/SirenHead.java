@@ -4,7 +4,6 @@ import org.bukkit.*;
 import org.bukkit.attribute.Attribute;
 import org.bukkit.command.*;
 import org.bukkit.entity.*;
-import org.bukkit.loot.LootTables;
 import org.bukkit.plugin.java.JavaPlugin;
 import org.bukkit.potion.*;
 import org.bukkit.util.Transformation;
@@ -51,7 +50,6 @@ public class SirenHead extends JavaPlugin {
             h.setRemoveWhenFarAway(false);
             h.getEquipment().clear();
             h.setCanPickupItems(false);
-            h.setLootTable(LootTables.EMPTY.getLootTable());
             h.getAttribute(Attribute.SCALE).setBaseValue(4.0);
             h.getAttribute(Attribute.MAX_HEALTH).setBaseValue(300);
             h.setHealth(300);
